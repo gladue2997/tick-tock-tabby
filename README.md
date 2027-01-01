@@ -2,7 +2,9 @@
 
 A first-person, Doom-style shop game that runs in the browser. You are a cat who buys and sells cat eye clocks. Haggle with odd customers, fix up stock, and blast the rats that come out after closing.
 
-To play, open `index.html` in a browser. There is nothing to install or build.
+**Play:** https://gladue2997.github.io/tick-tock-tabby/
+
+You can also download `index.html` and open it in a browser. There is nothing to install or build.
 
 ## How to win
 
